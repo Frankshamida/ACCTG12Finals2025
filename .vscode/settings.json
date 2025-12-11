@@ -1,0 +1,20 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.import.gradle.enabled": true,
+    "java.import.maven.enabled": false,
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "C:/Program Files/Microsoft/jdk-21.0.6.7-hotspot",
+            "default": true
+        }
+    ],
+    "[java]": {
+        "editor.defaultFormatter": "redhat.java"
+    },
+    "java.autobuild.enabled": true,
+    "java.eclipse.downloadSources": true,
+    "java.semanticHighlighting.enabled": true
+}
